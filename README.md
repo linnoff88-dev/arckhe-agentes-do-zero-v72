@@ -35,8 +35,8 @@ se mede sozinho.
 
 ## Mais no ARCKHé AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/cursos/392-sistema-de-agentes-do-zero-monte-o-seu-agente-de-ia-nos-10-passos-com-ia-gratis-no-computador/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/aulas/objetivo/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
 
 Formato ARCKHé AI Learning v7.2 · conteúdo aberto e gratuito · [linnoff88-dev.github.io/arckhe-agentes-do-zero-v72](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
