@@ -75,7 +75,7 @@
         {
           "rot": "Terminal · guardar e perguntar depois",
           "icone": "terminal",
-          "conteudo": "cd ~/agente-do-zero\ncp ~/agentes-do-zero-v72/kit/aula4/agente.py ~/agentes-do-zero-v72/kit/instrucoes.md .\npython3 agente.py \"lembre que meu cachorro se chama Thor\"\ncat memoria.json; echo\npython3 agente.py \"qual o nome do meu cachorro?\""
+          "conteudo": "cd ~/agente-do-zero\ncp ~/arckhe-agentes-do-zero-v72/kit/aula4/agente.py ~/arckhe-agentes-do-zero-v72/kit/instrucoes.md .\npython3 agente.py \"lembre que meu cachorro se chama Thor\"\ncat memoria.json; echo\npython3 agente.py \"qual o nome do meu cachorro?\""
         }
       ],
       "saida": {

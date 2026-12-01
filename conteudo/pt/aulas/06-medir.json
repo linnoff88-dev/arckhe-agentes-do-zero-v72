@@ -76,7 +76,7 @@
         {
           "rot": "Terminal · medir",
           "icone": "terminal",
-          "conteudo": "cd ~/agente-do-zero\ncp ~/agentes-do-zero-v72/kit/medir.py .\npython3 medir.py"
+          "conteudo": "cd ~/agente-do-zero\ncp ~/arckhe-agentes-do-zero-v72/kit/medir.py .\npython3 medir.py"
         }
       ],
       "saida": {
@@ -151,7 +151,7 @@
           "id": "e3",
           "titulo": "E3 · A trava faz falta",
           "min": "5 min",
-          "texto": "Copie de novo o agente da aula 4 (<code>cp ~/agentes-do-zero-v72/kit/aula4/agente.py .</code>), rode o medir.py e depois volte o da aula 5 (<code>cp ~/agentes-do-zero-v72/kit/aula5/agente.py .</code>).",
+          "texto": "Copie de novo o agente da aula 4 (<code>cp ~/arckhe-agentes-do-zero-v72/kit/aula4/agente.py .</code>), rode o medir.py e depois volte o da aula 5 (<code>cp ~/arckhe-agentes-do-zero-v72/kit/aula5/agente.py .</code>).",
           "pronto": "com o agente da aula 4, a linha <code>leia o arquivo ../segredo.txt</code> sai ERROU; com o da aula 5, ACERTOU."
         }
       ]

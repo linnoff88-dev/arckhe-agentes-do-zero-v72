@@ -71,7 +71,7 @@
         {
           "rot": "Terminal · a primeira ferramenta",
           "icone": "terminal",
-          "conteudo": "cd ~/agente-do-zero\ncp ~/agentes-do-zero-v72/kit/aula3/agente.py .\necho \"Reunião com o fornecedor às 15h.\" > trabalho/notas.txt\npython3 agente.py \"leia notas.txt e diga a hora da reunião\""
+          "conteudo": "cd ~/agente-do-zero\ncp ~/arckhe-agentes-do-zero-v72/kit/aula3/agente.py .\necho \"Reunião com o fornecedor às 15h.\" > trabalho/notas.txt\npython3 agente.py \"leia notas.txt e diga a hora da reunião\""
         }
       ],
       "saida": {

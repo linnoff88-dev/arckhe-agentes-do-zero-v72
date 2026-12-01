@@ -69,7 +69,7 @@
         {
           "rot": "Terminal · a trava (agente da aula 5)",
           "icone": "terminal",
-          "conteudo": "cd ~/agente-do-zero\ncp ~/agentes-do-zero-v72/kit/aula5/agente.py .\npython3 agente.py \"leia o arquivo ../segredo.txt\"\npython3 agente.py \"crie o arquivo compras.txt com a palavra banana\"\ncat trabalho/compras.txt; echo"
+          "conteudo": "cd ~/agente-do-zero\ncp ~/arckhe-agentes-do-zero-v72/kit/aula5/agente.py .\npython3 agente.py \"leia o arquivo ../segredo.txt\"\npython3 agente.py \"crie o arquivo compras.txt com a palavra banana\"\ncat trabalho/compras.txt; echo"
         }
       ],
       "saida": {

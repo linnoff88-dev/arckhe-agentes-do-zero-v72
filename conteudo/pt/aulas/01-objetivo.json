@@ -193,7 +193,7 @@
           "id": "e2",
           "titulo": "E2 · O seu objetivo",
           "min": "10 min",
-          "texto": "Copie o modelo para a sua pasta (<code>cp ~/agentes-do-zero-v72/kit/objetivo.md ~/agente-do-zero/</code>), abra com <code>nano ~/agente-do-zero/objetivo.md</code> e troque pelas suas palavras. No nano: setas para andar, Ctrl+O e Enter para salvar, Ctrl+X para sair. Vale para todo arquivo que o curso mandar editar. Pode ser o mesmo agente do exemplo.",
+          "texto": "Copie o modelo para a sua pasta (<code>cp ~/arckhe-agentes-do-zero-v72/kit/objetivo.md ~/agente-do-zero/</code>), abra com <code>nano ~/agente-do-zero/objetivo.md</code> e troque pelas suas palavras. No nano: setas para andar, Ctrl+O e Enter para salvar, Ctrl+X para sair. Vale para todo arquivo que o curso mandar editar. Pode ser o mesmo agente do exemplo.",
           "pronto": "o arquivo tem as três linhas, Faz, Não faz e Pronto quando, e a última cita um número que dá para medir."
         }
       ]
