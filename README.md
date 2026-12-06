@@ -39,4 +39,4 @@ se mede sozinho.
 - [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
 - [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
 
-Formato ARCKHÉ AI Learning v7.2 · conteúdo aberto e gratuito · [https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72)
+Formato ARCKHÉ AI Learning v7.2 · conteúdo aberto e gratuito · [https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/](https://linnoff88-dev.github.io/arckhe-agentes-do-zero-v72/)
